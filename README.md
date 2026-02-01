@@ -1,11 +1,11 @@
 <h1 align="center">Hi 👋, I'm Chandu Rayapudi</h1>
-<h3 align="center">A passionate frontend developer from India</h3>
+<h3 align="center">AI-Focused Software Engineer | Engineering Intelligent Solutions</h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=chandurayapudi&label=Profile%20views&color=0e75b6&style=flat" alt="chandurayapudi" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=chandurayapudi" alt="chandurayapudi" /></a> </p>
 
-<p align="left"> <a href="https://twitter.com/@chandurayapudi9" target="blank"><img src="https://img.shields.io/twitter/follow/@chandurayapudi9?logo=twitter&style=for-the-badge" alt="@chandurayapudi9" /></a> </p>
+<p align="left"> <a href="https://twitter.com/chandurayapudi9" target="blank"><img src="https://img.shields.io/twitter/follow/chandurayapudi9?logo=twitter&style=for-the-badge" alt="chandurayapudi9" /></a> </p>
 
 - 🌱 I’m currently learning **ML and Automations**
 
@@ -13,9 +13,11 @@
 
 - 📫 How to reach me **chandurayapudi99@gmail.com**
 
+- ⚡ Fun fact **Clean code makes me happy**
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
-<a href="https://twitter.com/@chandurayapudi9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="@chandurayapudi9" height="30" width="40" /></a>
+<a href="https://twitter.com/chandurayapudi9" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="chandurayapudi9" height="30" width="40" /></a>
 <a href="https://linkedin.com/in/chandu-rayapudi099" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="chandu-rayapudi099" height="30" width="40" /></a>
 </p>
 
